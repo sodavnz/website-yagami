@@ -1,0 +1,14 @@
+{
+  "name": "yagami-r2-worker",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^5.20260714.1",
+    "typescript": "~5.8.3",
+    "wrangler": "^4.20.0"
+  }
+}

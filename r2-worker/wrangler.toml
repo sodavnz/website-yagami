@@ -1,0 +1,18 @@
+name = "yagami-images"
+main = "src/index.ts"
+compatibility_date = "2026-07-01"
+
+[[r2_buckets]]
+binding = "IMAGES_BUCKET"
+bucket_name = "yagami-images"
+
+# Biến không bí mật - sửa ALLOWED_ORIGIN cho đúng domain thật của bạn rồi deploy lại
+# (npx wrangler deploy). anon key vốn đã public trong frontend nên để thẳng ở đây cũng an toàn.
+[vars]
+PUBLIC_BASE_URL = "https://pub-08d6782116014e70b6398e4c4c575f97.r2.dev"
+ALLOWED_ORIGIN = "https://yagami.online,http://localhost:3001,http://127.0.0.1:3001"
+SUPABASE_URL = "https://ernhbtyozgmeafvbigpc.supabase.co"
+SUPABASE_ANON_KEY = "sb_publishable_3O-26ALOB8OBR6-K2hKL8Q_-vipMTHH"
+
+# Biến bí mật thật sự (dùng cho script migration) - đã set bằng:
+#   npx wrangler secret put MIGRATION_SECRET
